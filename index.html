@@ -392,7 +392,7 @@ footer{background:var(--low);border-top:1px solid var(--line);padding:24px 0;fon
   </div>
 </dialog>
 <script>
-</script>
+
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),d=$('dialog');
 $$('.proj .link[type="button"]').forEach(b=>b.onclick=()=>{
   const c=b.closest('.proj');
@@ -430,6 +430,6 @@ const o=new IntersectionObserver(es=>es.forEach(e=>{
   if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}
 }));
 $$('section[id]').forEach(s=>o.observe(s));
-
+</script>
 </body>
 </html>

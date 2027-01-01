@@ -1,172 +1,258 @@
 <!DOCTYPE html>
 <html lang="tr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yusuf Sevinç - Özgeçmiş</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" async defer type="text/javascript"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yusuf Sevinç | Backend Geliştirici</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Instrument+Sans:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
-
 <body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">yusufsvn</a>
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#yetenekler">Yetenekler</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#egitim">Eğitim</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn primary" href="#iletisim">İletişime geç</a>
+  </div>
+</header>
 
-    <header>
-        <div class="container">
-            <h1 class="logo">Yusuf Sevinç</h1>
-            <nav>
-                <ul>
-                    <li><a style="color: whitesmoke;" href="#hakkimda">Hakkımda</a></li>
-                    <li><a style="color: whitesmoke;" href="#deneyim">Deneyim</a></li>
-                    <li><a style="color: whitesmoke;" href="#egitim">Eğitim</a></li>
-                    <li><a style="color: whitesmoke;" href="#yetenekler">Yetenekler</a></li>
-                    <li><a style="color: whitesmoke;" href="#iletisim">İletişim</a></li>
-                </ul>
-            </nav>
+<main>
+  <section class="hero">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Bilgisayar mühendisi</p>
+        <h1>API’ler ve full-stack web uygulamaları geliştiriyorum.</h1>
+        <p class="lead">Ben Yusuf Sevinç. 2026’da İnönü Üniversitesi’nden mezun oldum. C#, .NET Core ve Go ile çalışıyorum.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projeler">Projeleri gör</a>
+          <a class="btn" href="https://github.com/yusufsvn" target="_blank" rel="noopener">GitHub profili</a>
         </div>
-    </header>
+      </div>
+      <div class="card snap">
+        <img src="yusufsevinc.webp" alt="Yusuf Sevinç" onerror="this.remove()">
+        <dl>
+          <dt>Odak</dt>
+          <dd>Backend geliştirme</dd>
+          <dt>Eğitim</dt>
+          <dd>Bilgisayar Müh., 2026</dd>
+        </dl>
+        <p class="tags"><span>C#</span><span>.NET Core</span><span>Go</span><span>PostgreSQL</span><span>Redis</span><span>Angular</span></p>
+      </div>
+    </div>
+  </section>
 
-    <main>
-        <section id="tanitim" class="hero">
-            <div class="container">
-                <h2>Bilgisayar Mühendisi</h2>
-                <p class="ozet">
-                    Web Sayfama hoş geldiniz.
-                    Ben Son sınıf Bilgisayar mühendisi Öğrencisiyim.
-                    Hakkımda bilgi edinmek için linkleri kullanabilirsiniz.
-                </p>
-            </div>
-        </section>
+  <section id="hakkimda" class="alt">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">01 / Hakkımda</p>
+        <h2>Merakla başlayan bir yazılım yolculuğu</h2>
+        <p class="lead">Yazılım benim için lisede başlayan bir merak. Teknolojinin günlük hayattaki zorluklara pratik çözümler sunabilmesi beni bu alana çekti.</p>
+        <p class="lead">Uzun vadeli hedefim, ölçeklenebilir ve sürdürülebilir sistemler tasarlayan bir yazılım mimarı olmak.</p>
+      </div>
+      <div class="about-photo">
+        <img src="yusufsevinc.webp" alt="Yusuf Sevinç" onerror="this.remove();this.parentElement.textContent='Fotoğraf alanı: yusufsevinc.webp'">
+      </div>
+    </div>
+  </section>
 
-        <section id="hakkimda" class="section">
-            <div class="container">
-                <h2 class="section-title">Hakkımda</h2>
-                <div class="sectionIn">
-                    <div class="container">
-                        <p>
-                            Yazılım benim için lisede başlayan bir merak yolculuğu. Teknolojinin, insanların günlük
-                            hayattaki
-                            zorluklarına nasıl pratik çözümler sunabildiğini görmek, beni bu alana çeken en büyük güç
-                            oldu.
-                            Bu ilhamla, ilk kodlarımı yazmaya ve kendi kendimi geliştirmeye başladım.
-                        </p>
-                        <br>
-                        <p>
-                            Bilgisayar Mühendisliği eğitimimle bu merakı bir kariyere dönüştürme yolunda önemli adımlar
-                            attım.
-                            Teorik bilgiyi pratiğe döktüğüm okul projeleri ve kişisel çalışmalarım, yalnızca teknik
-                            becerilerimi
-                            değil, aynı zamanda bir takımın parçası olarak hareket etme ve zamanı etkin kullanma
-                            yeteneklerimi de
-                            şekillendirdi.
-                        </p>
-                        <br>
-                        <p>
-                            Uzun vadeli vizyonum, kodun arkasındaki büyük resmi görebilen bir yazılım mimarı olmak.
-                            Amacım, sadece işlevsel değil,
-                            aynı zamanda ölçeklenebilir ve sürdürülebilir sistemler tasarlayarak teknolojiye yön vermek.
-                            Bu heyecan verici yolda yeni
-                            şeyler öğrenmek ve ilham veren projelerde yer almak için sabırsızlanıyorum.
-                        </p>
-                    </div>
-                    <div class="container">
-                        <img src="/yusufsevinc.webp"
-                            alt="Profil Fotoğrafı" class="profile-pic">
-                    </div>
-                </div>
-            </div>
-        </section>
+  <section id="yetenekler">
+    <div class="wrap">
+      <p class="kicker">02 / Yetenekler</p>
+      <h2>Teknik yetkinlikler</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Backend ve API</h3>
+          <p>Uygulamaların arka planında çalışan sistemler, güvenli kullanıcı girişi ve veri iletişimi.</p>
+          <p class="tags"><span>C#</span><span>ASP.NET Core</span><span>Go</span><span>Node.js</span><span>Express</span><span>FastAPI</span><span>Python</span></p>
+        </article>
+        <article class="card">
+          <h3>Veri ve önbellek</h3>
+          <p>Bilgilerin düzenli saklanması ve sık kullanılan verilere hızlı erişim.</p>
+          <p class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></p>
+        </article>
+        <article class="card">
+          <h3>Frontend ve mobil</h3>
+          <p>Kullanıcıların etkileşime girdiği web arayüzleri ve mobil uygulamalar.</p>
+          <p class="tags"><span>TypeScript</span><span>JavaScript</span><span>Angular</span><span>React</span><span>HTML</span><span>CSS</span><span>Flutter</span><span>Dart</span></p>
+        </article>
+        <article class="card">
+          <h3>DevOps ve araçlar</h3>
+          <p>Uygulamaların yayına alınması, sunucu yönetimi ve sürüm takibi.</p>
+          <p class="tags"><span>Docker</span><span>AWS</span><span>Linux</span><span>Git</span><span>GitHub</span><span>WordPress</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <section id="deneyim" class="section">
-            <div class="container">
-                <h2 class="section-title2">Projeler</h2>
-                <div class="deneyim-item">
-                    <h3>Markdown Not Uygulaması</h3>
-                    <p class="sirket">Full-Stack Web Application</p>
-                    <ul>
-                        <li>Kişisel not alma ihtiyaçlarınızı karşılamak için modern web teknolojileri kullanılarak
-                            geliştirilmiştir.</li>
-                        <li>Angular ile kullanıcı arayüzü, .NET Core ile Sunucu tarafı ve PostgreSQL ile veritabanı
-                            tasarlandı</li>
-                        <li>REST API - Gerçek Zamanlı Markdown Önizleme - Dosya İşlemleri - Kimlik doğrulama - Onion
-                            Architecture
-                            - Generic repository - CQRS Pattern
-                        </li>
-                    </ul>
-                </div>
-                <div class="deneyim-item">
-                    <h3>Hava Durumu Uygulaması</h3>
-                    <p class="sirket">Full-Stack Web Application</p>
-                    <ul>
-                        <li>Günlük hava durumu bilgilerini görüntüleyen modern bir hava durumu uygulaması</li>
-                        <li>Angular ile kullanıcı arayüzü, .NET Core ile Sunucu tarafı tasarlandı</li>
-                        <li>MVC - Redis ile önbellekleme - Konum Bilgisine göre hava durumu - Şehir Bazlı Hava durumu
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+  <section id="projeler" class="alt">
+    <div class="wrap">
+      <p class="kicker">03 / Projeler</p>
+      <h2>Seçili projeler</h2>
+      <div class="actions filter">
+        <button class="chip" data-f="all" aria-pressed="true">Tümü</button>
+        <button class="chip" data-f="web" aria-pressed="false">Web</button>
+        <button class="chip" data-f="mobil" aria-pressed="false">Mobil</button>
+      </div>
+      <div class="grid">
+        <!-- E-Ticaret -->
+        <article class="card proj" data-cat="web"
+          data-repo="https://github.com/yusufsvn/ecommerce"
+          data-live="https://ecommerce.yusufsevinc.work"
+          data-img="ecommerce.webp">
+          <div class="proj-thumb">
+            <img src="ecommerce.webp" alt="E-Ticaret Platformu ekran görüntüsü" onerror="this.parentElement.textContent='Görsel alanı: /images/ecommerce-onizleme.webp'">
+          </div>
+          <h3>E-Ticaret Platformu</h3>
+          <p>Kullanıcıların ürün arayıp inceleyebildiği, güvenli ödeme yapabildiği uçtan uca bir online alışveriş sitesi.</p>
+          <p class="tags"><span>Go</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span></p>
+          <ul hidden>
+            <li>Yazım hatalarına toleranslı ve hızlı ürün arama sistemi</li>
+            <li>Farklı ürün türlerine (renk, beden vb.) göre esnek özellik tanımlama ve güvenli üyelik girişi</li>
+            <li>Ürün görselleri için bulut depolama ve Iyzico ile kredi kartı ödemesi</li>
+            <li>Gerçek kullanıma hazır, kesintisiz çalışacak şekilde yayına alma</li>
+          </ul>
+          <div class="proj-actions">
+            <button class="link" type="button">Projeyi incele</button>
+            <a class="link" href="https:/" target="_blank" rel="noopener">Canlı site ↗</a>
+          </div>
+        </article>
 
-        <section id="egitim" class="section">
-            <div class="container">
-                <h2 class="section-title">Eğitim Bilgileri</h2>
-                <div class="egitim-item">
-                    <h3>İnönü Üniversitesi</h3>
-                    <p class="bolum">Bilgisayar Mühendisliği | 2021 - 2026</p>
-                    <p>Web Yazılımları, Mobil uygulama, Veritabanı tasarımı, Oyun geliştirme, Görüntü işleme, Makine
-                        Öğrenmesi
-                        gibi çeşitli alanlarda fikir sahibi olmamı sağladı.
-                    </p>
+        <!-- Markdown Not -->
+        <article class="card proj" data-cat="web"
+          data-repo="https://github.com/yusufsvn/Markdown-Note-Web-Application"
+          data-live="https://github.com/yusufsvn/Markdown-Note-Web-Application"
+          data-img="markdown.webp">
+          <div class="proj-thumb">
+            <img src="markdown.webp" alt="Markdown Not Uygulaması ekran görüntüsü" onerror="this.parentElement.textContent='Görsel alanı: /images/markdown-not.webp'">
+          </div>
+          <h3>Markdown Not Uygulaması</h3>
+          <p>Kişisel notlarınızı düzenli bir şekilde yazıp saklayabileceğiniz, yazdığınız biçimlendirmeleri anında görebileceğiniz web defteri.</p>
+          <p class="tags"><span>C#</span><span>.NET 8</span><span>Angular 19</span><span>PostgreSQL</span></p>
+          <ul hidden>
+            <li>Yazarken aynı anda biçimlendirilmiş halini gösteren pratik editör</li>
+            <li>Her kullanıcının yalnızca kendi notlarını görebildiği güvenli hesap sistemi</li>
+            <li>İleride yeni özellikler eklemeyi kolaylaştıran düzenli kod yapısı</li>
+          </ul>
+          <div class="proj-actions">
+            <button class="link" type="button">Projeyi incele</button>
+            <a class="link" href="https://github.com/yusufsvn/Markdown-Note-Web-Application" target="_blank" rel="noopener">Github Repository ↗</a>
+          </div>
+        </article>
 
-                </div>
+        <!-- Hava Durumu -->
+        <article class="card proj" data-cat="web"
+          data-repo="https://github.com/yusufsvn/WeatherApp"
+          data-live="">
+          <h3>Hava Durumu Uygulaması</h3>
+          <p>Bulunduğunuz konuma veya seçtiğiniz bir Türkiye şehrine göre günlük ve saatlik hava tahminlerini gösteren sade bir uygulama.</p>
+          <p class="tags"><span>TypeScript</span><span>Angular</span><span>.NET Core</span><span>Redis</span></p>
+          <ul hidden>
+            <li>24 saatlik detaylı hava durumu tahmini</li>
+            <li>Sıcaklık ve rüzgar değişimlerini kolay anlaşılır grafiklerle sunma</li>
+            <li>Tekrarlanan sorgularda veriyi hızlı getiren önbellekleme yapısı</li>
+          </ul>
+          <div class="proj-actions">
+            <button class="link" type="button">Projeyi incele</button>
+          </div>
+        </article>
 
-            </div>
-        </section>
+        <!-- Film Atlas -->
+        <article class="card proj" data-cat="web"
+          data-repo="https://github.com/yusufsvn/Movie-Discussion"
+          data-live="">
+          <h3>Film Atlas</h3>
+          <p>Film ve diziler hakkında yorum yapıp tartışabileceğiniz, yorumların olumlu mu olumsuz mu olduğunu yapay zekâyla analiz eden sosyal platform.</p>
+          <p class="tags"><span>Node.js</span><span>Express</span><span>FastAPI</span><span>MongoDB</span></p>
+          <ul hidden>
+            <li>Üyelik, yorum yazma ve yorumlara yanıt verme özelliği</li>
+            <li>Türkçe yorumların duygu tonunu (olumlu/olumsuz) otomatik tespit etme</li>
+            <li>İçerik ekleme ve düzenleme için yönetici paneli</li>
+          </ul>
+          <div class="proj-actions">
+            <button class="link" type="button">Projeyi incele</button>
+          </div>
+        </article>
 
-        <section id="yetenekler" class="section">
-            <div class="container">
-                <h2 class="section-title2">Yetenekler</h2>
-                <ul class="yetenek-listesi">
-                    <li>C#</li>
-                    <li>ASP.Net Core</li>
-                    <li>Angular</li>
-                    <li>Redis</li>
-                    <li>PostgreSQL</li>
-                    <li>MongoDB</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>TypeScript</li>
-                    <li>Node.js</li>
-                    <li>Python</li>
-                    <li>Git & GitHub</li>
-                </ul>
-            </div>
-        </section>
+        <!-- Hasarlı Bina Haritası -->
+        <article class="card proj" data-cat="mobil"
+          data-repo="https://github.com/yusufsvn/Damaged-Buildings"
+          data-live="">
+          <h3>Hasarlı Bina Haritası</h3>
+          <p>Deprem sonrası hasar gören binaların harita üzerinde işaretlenip durumunun takip edilebildiği mobil uygulama.</p>
+          <p class="tags"><span>Flutter</span><span>Dart</span></p>
+          <ul hidden>
+            <li>Haritaya dokunarak bina konumu ve hasar bilgisi ekleme</li>
+            <li>Hasar derecesine göre farklı renklerle gösterilen işaretçiler</li>
+            <li>Bir işaretçiye dokunarak o binanın hasar detaylarını görüntüleme</li>
+          </ul>
+          <div class="proj-actions">
+            <button class="link" type="button">Projeyi incele</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-        <section id="iletisim" class="section">
-            <div class="container">
-                <h2 class="section-title">İletişim</h2>
-                <p>Proje teklifleri veya işbirliği için aşağıdaki kanallardan bana ulaşabilirsiniz.</p>
-                <p><strong>E-posta:</strong> <a href="mailto:yusuf_sevinc25@outlook.com">yusuf_sevinc25@outlook.com</a>
-                </p>
-                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yusuf-sevinç-464b0a220"
-                        target="_blank">https://www.linkedin.com/in/yusuf-sevinç-464b0a220</a></p>
-                <p><strong>Github:</strong> <a href="https://www.github.com/yusufsvn" target="_blank">yusufsvn</a></p>
+  <section id="egitim">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">04 / Eğitim</p>
+        <h2>İnönü Üniversitesi</h2>
+        <p class="lead">Bilgisayar Mühendisliği, 2021 - 2026. Web, mobil, veritabanı tasarımı, oyun geliştirme, görüntü işleme ve makine öğrenmesi alanlarında çalıştım.</p>
+      </div>
+      <div class="section-illustration">
+        <img src="egitim-illustration.jpeg" alt="Bilgisayar Mühendisliği Eğitim İllüstrasyonu">
+      </div>
+    </div>
+  </section>
 
-            </div>
 
-            </section>
-          
-
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Yusuf Sevinç. This site builded with vibe coding</p>
+  <section id="iletisim" class="alt">
+    <div class="wrap split">
+      <div class="section-illustrationreverse">
+        <img src="iletisim-illustration.jpeg" alt="İletişim ve İş Birliği İllüstrasyonu">
+      </div>
+      <div>
+        <p class="kicker">05 / İletişim</p>
+        <h2>Birlikte çalışalım</h2>
+        <p class="lead">İş fırsatları, proje teklifleri veya fikir alışverişi için bana yazabilirsiniz.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:yusuf_sevinc25@outlook.com">E-posta gönder</a>
+          <button class="btn" id="kopya" type="button">E-postayı kopyala</button>
+          <a class="btn" href="https://www.linkedin.com/in/yusuf-sevinç-464b0a220" target="_blank" rel="noopener">LinkedIn</a>
         </div>
-    </footer>
-    
+        <p class="lead" aria-live="polite" id="durum">yusuf_sevinc25@outlook.com</p>
+      </div>
+    </div>
+  </section>
+
+
+
+</main>
+
+<footer>
+  <div class="wrap">© 2027 Yusuf Sevinç</div>
+</footer>
+
+<dialog aria-labelledby="mb">
+  <img class="modal-img" id="mi" alt="" hidden>
+  <h3 id="mb"></h3>
+  <p id="mo"></p>
+  <ul id="ml"></ul>
+  <div class="actions">
+    <button class="btn" id="kapat">Kapat</button>
+    <a class="btn btn-live" id="mlive" target="_blank" rel="noopener" hidden>Canlı siteyi aç ↗</a>
+    <a class="btn primary" id="mr" target="_blank" rel="noopener">Kodu incele</a>
+  </div>
+</dialog>
+
 
 </body>
-
 </html>
